@@ -230,3 +230,5 @@ class ChatHistoryComponent:
 
         Args:
             sessi
+        """
+        pass
