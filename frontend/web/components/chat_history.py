@@ -229,6 +229,10 @@ class ChatHistoryComponent:
         """Render session list
 
         Args:
+<<<<<<< HEAD
             sessi
         """
         pass
+=======
+            sessi"""
+>>>>>>> a7e410e (feat: implement multi-agent swarm architecture for autonomous red teaming)
